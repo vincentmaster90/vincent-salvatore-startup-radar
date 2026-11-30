@@ -1,155 +1,5 @@
 [
   {
-    "id": "web-inception-super-duper-demo-day-iv-20261119",
-    "name": "Inception Super Duper Demo Day IV (Palo Alto + livestream)",
-    "startISO": "2026-11-20T00:00:00+00:00",
-    "endISO": "2026-11-20T03:00:00+00:00",
-    "format": "hybrid",
-    "venue": "Palo Alto, CA (indirizzo dopo registrazione)",
-    "address": "Palo Alto, CA, USA",
-    "city": "Palo Alto",
-    "topic": "Demo day: founder seriali AI-native pitchano a investitori; reception con founder e VC",
-    "price": "Gratis (GA sold out)",
-    "priceNote": "General Admission esaurito; ticket Active Investors / Virtual livestream su approvazione",
-    "audience": "Investors / founders / advisors",
-    "distKm": 8536,
-    "distNote": "~8536 km da Bath · volo intercontinentale",
-    "url": "https://luma.com/f38khcnl",
-    "notes": "Fonte Luma/web · 19 Nov 16:00–19:00 PT · aggiunto 9 Nov 2026",
-    "goodForCards": true,
-    "types": [
-      "Demo day",
-      "Pitch",
-      "VC/Angel networking"
-    ],
-    "zone": "us",
-    "source": "web"
-  },
-  {
-    "id": "web-supercrowd-live-pitch-q4-2026-11-20",
-    "name": "Live Pitch Q4 2026 — The Super Crowd (online)",
-    "startISO": "2026-11-20T01:00:00+00:00",
-    "endISO": "2026-11-20T03:00:00+00:00",
-    "format": "online",
-    "venue": "Online (livestream + networking room)",
-    "address": "Online",
-    "city": "Online",
-    "topic": "Live pitch online di founder a investitori, networking room",
-    "price": "Gratis / Free",
-    "priceNote": "ticket viewer o investor gratuiti",
-    "audience": "Investors / viewers",
-    "distKm": null,
-    "distNote": null,
-    "url": "https://thesupercrowd.com/tickets/live-pitch-2026-q4",
-    "notes": "Fonte The Super Crowd · 19 Nov 8 PM ET = 01:00 UK del 20 Nov",
-    "goodForCards": false,
-    "types": [
-      "Pitch",
-      "VC/Angel networking"
-    ],
-    "zone": "other",
-    "source": "web"
-  },
-  {
-    "audience": "Investors / VCs / angels / F&B founders",
-    "priceNote": "Eventbrite reports sold out",
-    "notes": "Fonte Eventbrite · Funding Gap Consulting · series final",
-    "goodForCards": true,
-    "source": "eventbrite",
-    "id": "web-f7b-fb-investment-final-london-2026-11-20",
-    "name": "F7B Food & Beverage Investment Series — The Final",
-    "startISO": "2026-11-20T14:00:00.000Z",
-    "endISO": "2026-11-20T17:00:00.000Z",
-    "format": "offline",
-    "venue": "TIDE Bankside",
-    "address": "135 Park Street, London SE1 9EA",
-    "city": "London",
-    "topic": "Grand final: strongest F&B founders pitch; winners & investment introductions (£2m mandate)",
-    "price": "Sold out (verifica Eventbrite)",
-    "distKm": 159,
-    "distNote": "~2h–2h30 in treno da Bath · ~2h30–3h in auto",
-    "url": "https://www.eventbrite.com/e/food-beverage-event-the-final-food-beverage-investment-series-tickets-1992203866393",
-    "types": [
-      "Pitch",
-      "Investor",
-      "Fundraising"
-    ],
-    "zone": "londra"
-  },
-  {
-    "id": "luma-evt-8hsrXPJhiwvRV9o",
-    "name": "Founders Meetup - London",
-    "startISO": "2026-11-20T17:30:00.000Z",
-    "endISO": "2026-11-20T18:30:00.000Z",
-    "format": "offline",
-    "venue": "WeWork - Office Space & Coworking",
-    "address": "WeWork - Office Space & Coworking",
-    "city": "London",
-    "topic": "Founders Meetup - London",
-    "price": "Gratis / Free",
-    "priceNote": "gratuito",
-    "audience": "Founders / investors / startup community",
-    "distKm": 156,
-    "distNote": "~2h–2h30 in treno da Bath · ~2h30–3h in auto",
-    "url": "https://luma.com/4xp2bwzv",
-    "notes": "Fonte Luma · 16VC",
-    "goodForCards": true,
-    "types": [
-      "VC/Angel networking"
-    ],
-    "zone": "londra",
-    "source": "luma"
-  },
-  {
-    "id": "luma-evt-JuS2J0Ot0sqhN2Z",
-    "name": "MAKE ME MONEY_ Demo Day",
-    "startISO": "2026-11-21T12:00:00.000Z",
-    "endISO": "2026-11-21T18:00:00.000Z",
-    "format": "offline",
-    "venue": "Encode Hub",
-    "address": "Encode Hub, 41 Pitfield Street, London N1 6DA",
-    "city": "London",
-    "topic": "Demo day: startup presentano i progetti al pubblico/investitori",
-    "price": "Gratis / Free",
-    "priceNote": "gratuito",
-    "audience": "Founders / investors / startup community",
-    "distKm": 158,
-    "distNote": "~2h treno da Bath (Paddington) + metro",
-    "url": "https://luma.com/xa6fowhe",
-    "notes": "Fonte Luma · 12:00 UK",
-    "goodForCards": true,
-    "types": [
-      "Demo day",
-      "Pitch"
-    ],
-    "zone": "londra",
-    "source": "luma"
-  },
-  {
-    "id": "luma-evt-69AcYAjnTqv9wNP",
-    "name": "Claude x Booster Pitch Competition",
-    "startISO": "2026-11-21T16:00:00.000Z",
-    "endISO": "2026-11-21T19:00:00.000Z",
-    "format": "offline",
-    "venue": "Londra (indirizzo su Luma dopo registrazione)",
-    "address": "London, United Kingdom",
-    "city": "London",
-    "topic": "Pitch competition Claude x Booster: founder pitchano davanti a giuria/community",
-    "price": "Gratis / Free",
-    "priceNote": "gratuito",
-    "audience": "Founders / investors / startup community",
-    "distKm": 155,
-    "distNote": "~2h–2h30 in treno da Bath · ~2h30–3h in auto",
-    "url": "https://luma.com/umhtdzej",
-    "notes": "Fonte Luma · Personal · Host: Chelsea Semou, Claude, Abdul Azeem Makarim",
-    "goodForCards": true,
-    "types": [
-      "Pitch"
-    ],
-    "zone": "londra",
-    "source": "luma"
-  },
-  {
     "id": "luma-evt-A408HD1bgKP62Rg",
     "name": "Deep Tech Founder & Investor Breakfast vol.2",
     "startISO": "2026-11-23T08:30:00.000Z",
@@ -1327,6 +1177,31 @@
     "zone": "eu_west"
   },
   {
+    "id": "luma-evt-3ESqj5Yi4zI2OlL",
+    "name": "2026 Deep Tech Founders & Investors Summit — Robotics, World Models & AI Infra (Newlab, Brooklyn)",
+    "startISO": "2026-12-01T23:00:00.000Z",
+    "endISO": "2026-12-02T02:30:00.000Z",
+    "format": "offline",
+    "venue": "Newlab, Brooklyn Navy Yard",
+    "address": "Brooklyn Navy Yard, Brooklyn, NY, USA",
+    "city": "Brooklyn",
+    "topic": "Summit su candidatura per founder deep tech e partner VC (host Volumes + Doozy Robotics): keynote a sorpresa, fireside 'Path to Safe Physical AGI & Robotics Commercialization', Q&A, networking e tour degli studi. 18:00–21:30 ET l'1 dic (= 23:00 UK 1 dic – 02:30 UK 2 dic)",
+    "price": "Gratis / Free",
+    "priceNote": "gratuito; candidatura valutata dal comitato host (approvazione)",
+    "audience": "Founder deep tech/robotica, partner VC, industria",
+    "distKm": 5426,
+    "distNote": "~5426 km da Bath · volo intercontinentale",
+    "url": "https://luma.com/rfrr11la",
+    "notes": "Fonte Luma · niente pitch, networking founder–VC",
+    "goodForCards": true,
+    "types": [
+      "VC/Angel networking",
+      "Conferenza/Fiera"
+    ],
+    "zone": "us",
+    "source": "luma"
+  },
+  {
     "priceNote": "gratuito per startup (selezione); pass Investitore/Giudice con approvazione (profilo LinkedIn)",
     "audience": "VC, angel, family office; startup K-lifestyle",
     "notes": "Fonte Luma (beSUCCESS Media Group) · durata non indicata",
@@ -1480,6 +1355,31 @@
     "source": "web"
   },
   {
+    "priceNote": "gratuito; registrazione Luma + registrazione gratuita obbligatoria a Tech Spirit Barcelona",
+    "audience": "Investitori, agrifood, mentor, founder",
+    "notes": "Fonte Luma (eWorks)",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-ewa-advanced-demo-day-barcelona-2026-12-02",
+    "name": "EWA Advanced Demo Day 2026 — EIT Food women founders (Tech Spirit Barcelona)",
+    "startISO": "2026-12-02T13:30:00+00:00",
+    "endISO": "2026-12-02T15:45:00+00:00",
+    "format": "offline",
+    "venue": "Casa Llotja de Mar (Sala del Ple, dentro Tech Spirit Barcelona)",
+    "address": "Pg. d'Isabel II 1, Pis 2, Ciutat Vella, 08003 Barcelona, Spain",
+    "city": "Barcelona",
+    "topic": "Demo day del programma EIT Food/Esade: 10 founder donne agrifood/biotech/foodtech da 7 paesi pitchano a una giuria esperta + Q&A, premiazione, networking con investitori di Tech Spirit. 14:30–16:45 ora di Barcellona (13:30–15:45 UK)",
+    "price": "Gratis / Free",
+    "distKm": 1164,
+    "distNote": "~1164 km da Bath · volo Bristol→Barcellona ~2h",
+    "url": "https://luma.com/vgtpg7lr",
+    "types": [
+      "Demo day",
+      "Pitch"
+    ],
+    "zone": "europe"
+  },
+  {
     "id": "luma-evt-b92ZaVm0tHU9XuE",
     "name": "CTA 5.0 Demo Day & Conference — Cancer Tech Accelerator (Londra)",
     "startISO": "2026-12-02T13:30:00.000Z",
@@ -1631,6 +1531,30 @@
     "distNote": "~1 km dal centro di Bath · a piedi"
   },
   {
+    "priceNote": "registrazione come pubblico tramite il link del post (candidature pitch chiuse il 9 nov); prezzo non indicato",
+    "audience": "Founder, investitori, ecosistema",
+    "notes": "Fonte post LinkedIn Foundervine",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-foundervine-wray-forward-pitch-rum-punch-2026-12-02",
+    "name": "Wray Forward Pitch & Rum Punch — Foundervine (Londra, finale dell'anno)",
+    "startISO": "2026-12-02T18:00:00+00:00",
+    "endISO": "2026-12-02T21:30:00+00:00",
+    "format": "offline",
+    "venue": "Campari",
+    "address": "14–16 Great Portland St, London W1W 8QW",
+    "city": "London",
+    "topic": "Sei founder pitchano dal vivo davanti a investitori e leader di settore per una quota di un fondo grant da £5.000 (+ Social Media Star Award), networking con founder e investitori. 18:00–21:30",
+    "price": "Vedi link",
+    "distKm": 154,
+    "distNote": "~155 km da Bath · ~1h30 in treno (GWR) · ~2h30 in auto",
+    "url": "https://www.linkedin.com/posts/foundervine_wrayforward-pitchandrumpunch-foundervine-activity-7510307355205627904-IF0f",
+    "types": [
+      "Pitch"
+    ],
+    "zone": "londra"
+  },
+  {
     "id": "luma-evt-pmebhUtks9yhnhm",
     "name": "Scaling to an Exit — Bae HQ x CMS equIP x Airwallex (Londra)",
     "startISO": "2026-12-02T18:00:00.000Z",
@@ -1647,6 +1571,30 @@
     "distNote": "~155 km da Bath · ~1h30 in treno (GWR) · ~2h30 in auto",
     "url": "https://luma.com/scalingtoexit26",
     "notes": "Fonte Luma · secondario (talk + networking, niente pitch)",
+    "goodForCards": true,
+    "types": [
+      "VC/Angel networking"
+    ],
+    "zone": "londra",
+    "source": "luma"
+  },
+  {
+    "id": "luma-evt-IfzTPKYqAPUZXHo",
+    "name": "Founding, VC e portare una startup UK negli USA — fireside con Soma Pirityi (UCL, Londra)",
+    "startISO": "2026-12-02T18:00:00.000Z",
+    "endISO": "2026-12-02T20:00:00.000Z",
+    "format": "offline",
+    "venue": "UCL Roberts Building, Room 309",
+    "address": "Roberts Building, Torrington Place, London WC1E 7JE",
+    "city": "London",
+    "topic": "Fireside chat con Soma Pirityi (Forbes 30U30, ex VC pre-seed, CEO ETA Technologies): cosa guardano i VC in un team fondatore, red flag, entrare nel VC, espansione negli USA + Q&A. 18:00–20:00",
+    "price": "Gratis / Free",
+    "priceNote": "gratuito; registrazione su Luma",
+    "audience": "Studenti, founder, aspiranti VC",
+    "distKm": 155,
+    "distNote": "~155 km da Bath · ~1h30 in treno (GWR) · ~2h30 in auto",
+    "url": "https://luma.com/k3w7qdzg",
+    "notes": "Fonte Luma · secondario (talk, niente pitch)",
     "goodForCards": true,
     "types": [
       "VC/Angel networking"
@@ -1699,6 +1647,31 @@
     "distKm": 5427,
     "distNote": "~5427 km da Bath · volo intercontinentale",
     "url": "https://startupvalley.club/events/new-york-2026-12-02",
+    "types": [
+      "Pitch",
+      "VC/Angel networking"
+    ],
+    "zone": "us"
+  },
+  {
+    "priceNote": "biglietti da $10 su Luma/Eventbrite; investitori gratis su richiesta; slot pitch a pagamento",
+    "audience": "Founder, angel, VC, venture scout",
+    "notes": "Fonte startupvalley.club",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-startupvalley-boston-2026-12-02",
+    "name": "Startup Pitch Night & Networking — Boston (Startup Valley, 2 Dec)",
+    "startISO": "2026-12-03T00:00:00+00:00",
+    "endISO": "2026-12-03T03:00:00+00:00",
+    "format": "offline",
+    "venue": "1280 Cambridge St",
+    "address": "1280 Cambridge St, Cambridge/Boston, MA 02139, USA",
+    "city": "Boston",
+    "topic": "Pitch night: founder (es. TĀPR, Kuiper Lab, Pharmacy Shortage Solutions; round $400k–$1M) pitchano con Q&A di angel e VC, networking prima e dopo. 19:00–22:00 ET del 2 dic (= 00:00–03:00 UK del 3 dic)",
+    "price": "Da $10 (investitori gratis)",
+    "distKm": 5123,
+    "distNote": "~5123 km da Bath · volo intercontinentale",
+    "url": "https://startupvalley.club/events/boston-2026-12-02",
     "types": [
       "Pitch",
       "VC/Angel networking"
@@ -2179,6 +2152,31 @@
     "source": "web"
   },
   {
+    "id": "luma-evt-ym7GcCyKdoHvPwf",
+    "name": "Grishin Robotics Accelerator — Cohort 5 Pitch Practice pre-Demo Day (Londra, solo founder)",
+    "startISO": "2026-12-04T09:30:00.000Z",
+    "endISO": "2026-12-04T14:00:00.000Z",
+    "format": "offline",
+    "venue": "Londra (indirizzo dopo approvazione; co-host IDEALondon)",
+    "address": "London (TBC)",
+    "city": "London",
+    "topic": "Prova generale pubblica dei pitch di 3' della Cohort 5 del Grishin Robotics Accelerator (VC early-stage) prima del Demo Day: colazione 09:30, pitch 10:00–12:00, networking 12:00–14:00. Riservato a founder",
+    "price": "Gratis / Free",
+    "priceNote": "gratuito; biglietto 'Founder' con approvazione host",
+    "audience": "Founder (solo founder)",
+    "distKm": 155,
+    "distNote": "~155 km da Bath · ~1h30 in treno (GWR) · ~2h30 in auto",
+    "url": "https://luma.com/6rdwt4mm",
+    "notes": "Fonte Luma · solo founder",
+    "goodForCards": true,
+    "types": [
+      "Pitch",
+      "Demo day"
+    ],
+    "zone": "londra",
+    "source": "luma"
+  },
+  {
     "priceNote": "gratuito; registrazione via Luma con approvazione host",
     "audience": "Angel, investitori pre-seed, founder, ecosistema",
     "notes": "Fonte anopenroom.com (registrazione su Luma)",
@@ -2202,6 +2200,31 @@
       "Pitch"
     ],
     "zone": "eu_west"
+  },
+  {
+    "priceNote": "gratuito; ticket su Luma",
+    "audience": "Investitori, alumni, founder, studenti",
+    "notes": "Fonte Palaner (evento Luma)",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-hsc-bolt-launch-night-boston-2026-12-04",
+    "name": "HSC BOLT Launch Night Fall 2026 — Husky Startup Challenge (Northeastern, Boston)",
+    "startISO": "2026-12-04T23:00:00+00:00",
+    "endISO": "2026-12-05T02:00:00+00:00",
+    "format": "offline",
+    "venue": "Northeastern University ISEC Auditorium",
+    "address": "Interdisciplinary Science and Engineering Complex, 805 Columbus Ave, Boston, MA, USA",
+    "city": "Boston",
+    "topic": "Le venture growth-stage della prima cohort HSC Bolt pitchano a giudici, investitori e pubblico per premi in denaro, poi networking nell'atrio. 18:00–21:00 ET (23:00 UK 4 dic – 02:00 UK 5 dic)",
+    "price": "Gratis / Free",
+    "distKm": 5124,
+    "distNote": "~5124 km da Bath · volo intercontinentale",
+    "url": "https://palaner.com/events/luma-0ac7ce766b",
+    "types": [
+      "Pitch",
+      "Demo day"
+    ],
+    "zone": "us"
   },
   {
     "id": "web-lvlup-power-of-the-pitch-week-2026-11-16",
@@ -2702,6 +2725,31 @@
     ],
     "zone": "online",
     "source": "web"
+  },
+  {
+    "priceNote": "gratuito; registrazione obbligatoria (scegliere 'online attendance' per lo streaming)",
+    "audience": "Founder creativi, investitori, ecosistema",
+    "notes": "Fonte aalto.fi",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-aalto-creatives-demo-day-2026-12-09",
+    "name": "Aalto Creatives Demo Day — dicembre 2026 (Espoo + online)",
+    "startISO": "2026-12-09T11:00:00+00:00",
+    "endISO": "2026-12-09T14:00:00+00:00",
+    "format": "hybrid",
+    "venue": "Marsio, Saastamoinen Foundation Stage",
+    "address": "Otakaari 2, Espoo, Finland",
+    "city": "Espoo",
+    "topic": "Demo day del pre-incubatore Aalto Creatives: 10 pitch di 3' con feedback da un panel che include Sari Hurme-Mehtälä (Sparkmind Capital VC), keynote Creative Business Network, networking. 13:00–16:00 ora finlandese (11:00–14:00 UK); disponibile anche online",
+    "price": "Gratis / Free",
+    "distKm": 1941,
+    "distNote": "~1941 km da Bath · volo / oppure online",
+    "url": "https://www.aalto.fi/en/events/aalto-creatives-demo-day-december-2026",
+    "types": [
+      "Demo day",
+      "Pitch"
+    ],
+    "zone": "europe"
   },
   {
     "id": "web-accelerateher-showcase-aberdeen-20261209",
@@ -3357,6 +3405,30 @@
     "zone": "online"
   },
   {
+    "priceNote": "gratuito",
+    "audience": "Investitori, founder, studenti, ecosistema Austin",
+    "notes": "Fonte happeningnext.com",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-tvl-investment-competition-austin-2026-12-11",
+    "name": "Fall 2026 Texas Venture Labs Investment Competition (UT Austin)",
+    "startISO": "2026-12-11T15:00:00+00:00",
+    "endISO": "2026-12-11T23:30:00+00:00",
+    "format": "offline",
+    "venue": "Crum Auditorium, Robert B. Rowling Hall (UT Austin)",
+    "address": "300 W Martin Luther King Jr Blvd, Austin, TX, USA",
+    "city": "Austin",
+    "topic": "Startup di studenti graduate UT pitchano a un panel di investitori per un montepremi di $50.000: semifinali 09:00–11:45, finali 14:00–16:15, premiazione 17:00 e reception/networking 17:30 (ora di Austin; 15:00–23:30 UK)",
+    "price": "Gratis / Free",
+    "distKm": 7774,
+    "distNote": "~7774 km da Bath · volo intercontinentale",
+    "url": "https://happeningnext.com/event/fall-2026-tvl-investment-competition-eid1ef0l6se44nr",
+    "types": [
+      "Pitch"
+    ],
+    "zone": "us"
+  },
+  {
     "priceNote": "ingresso incluso nel pass del festival; investitori/giuria su invito (innovation@likegroup.io)",
     "audience": "VC, angel, family office, CVC, founder LatAm",
     "notes": "Fonte tuluminnovationfest.com",
@@ -3630,6 +3702,31 @@
     "source": "web"
   },
   {
+    "priceNote": "registrazione col form 'Anmäl mig'; posti limitati con priorità a membri, partner e investitori Connect",
+    "audience": "Startup, business angel, VC, ecosistema",
+    "notes": "Fonte connectsverige.se",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-connect-pitch-meetup-stockholm-2026-12-17",
+    "name": "Connect Pitch Meetup / AW — December 2026 Edition (Stoccolma)",
+    "startISO": "2026-12-17T16:00:00+00:00",
+    "endISO": "2026-12-17T19:00:00+00:00",
+    "format": "offline",
+    "venue": "Embassy House Co-Working",
+    "address": "Östgötagatan 12, 116 25 Stockholm, Sweden",
+    "city": "Stockholm",
+    "topic": "Pitch di startup (raccolte €100K–€1M+) con Q&A, panel Connect opzionale, high-speed networking con investitori ed ecosistema Connect Öst. 17:00–20:00 ora svedese (16:00–19:00 UK)",
+    "price": "Vedi link",
+    "distKm": 1554,
+    "distNote": "~1554 km da Bath · volo",
+    "url": "https://connectsverige.se/event/chd39/",
+    "types": [
+      "Pitch",
+      "VC/Angel networking"
+    ],
+    "zone": "europe"
+  },
+  {
     "priceNote": "vedi link",
     "audience": "Founder, angel, VC",
     "notes": "Fonte roastmystartup.fr · orario di fine non indicato",
@@ -3852,6 +3949,30 @@
     ],
     "zone": "online",
     "source": "web"
+  },
+  {
+    "priceNote": "biglietti su Eventbrite; nessun rimborso",
+    "audience": "Founder, angel, VC, operator",
+    "notes": "Fonte Eventbrite · secondario (networking, niente pitch)",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-networx-london-funding-2027-01-12",
+    "name": "Startup Funding & Networking: VCs, Angels & Founders — Networx London (12 Jan)",
+    "startISO": "2027-01-12T18:30:00+00:00",
+    "endISO": "2027-01-12T21:30:00+00:00",
+    "format": "offline",
+    "venue": "Eight Members Club Moorgate (rooftop)",
+    "address": "1 Dysart Street, London EC2A 2BX",
+    "city": "London",
+    "topic": "Networking su fundraising tra founder, angel e VC: intro, networking, 'Founder Spotlight' (Q&A di 5' con un founder), poi networking informale — niente pitch. 18:30–21:30, 21+",
+    "price": "Vedi Eventbrite",
+    "distKm": 158,
+    "distNote": "~155 km da Bath · ~1h30 in treno (GWR) · ~2h30 in auto",
+    "url": "https://www.eventbrite.co.uk/e/startup-funding-networking-vcs-angels-founders-tickets-2005207456481",
+    "types": [
+      "VC/Angel networking"
+    ],
+    "zone": "londra"
   },
   {
     "id": "web-cambridge-london-ls-showcase-sf-2027-01-13",
@@ -4180,6 +4301,32 @@
     "distNote": "~160 km da Bath · treno ~1h30 per London Paddington"
   },
   {
+    "priceNote": "gratuito; registrazione su Luma con approvazione host",
+    "audience": "Investitori, founder AI",
+    "notes": "Fonte trymimetic (evento Luma)",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-inception-cohort-26-demo-day-sf-2027-01-25",
+    "name": "Inception Studio — Cohort 26 Demo Day (San Francisco)",
+    "startISO": "2027-01-26T01:00:00+00:00",
+    "endISO": "2027-01-26T04:00:00+00:00",
+    "format": "offline",
+    "venue": "San Francisco (indirizzo agli ospiti approvati)",
+    "address": "San Francisco, CA, USA",
+    "city": "San Francisco",
+    "topic": "Demo day dell'acceleratore non-profit Inception Studio per founder AI: showcase pitch con Q&A degli investitori 17:30–18:30, poi happy hour con i founder. 17:00–20:00 PT del 25 gen (= 01:00–04:00 UK del 26 gen); solo in presenza",
+    "price": "Gratis / Free",
+    "distKm": 8519,
+    "distNote": "~8519 km da Bath · volo intercontinentale",
+    "url": "https://events.trymimetic.com/events/sf/inception-cohort-26-demo-day-dec-2026",
+    "types": [
+      "Demo day",
+      "Pitch",
+      "VC/Angel networking"
+    ],
+    "zone": "us"
+  },
+  {
     "source": "web",
     "goodForCards": true,
     "priceNote": "vedi link",
@@ -4457,6 +4604,31 @@
     "source": "web"
   },
   {
+    "priceNote": "pitch startup €280 early bird (fino 11 dic) / €350; partecipazione investitori tramite registrazione (pacchetti sponsor a parte)",
+    "audience": "VC, CVC, investitori impact, industria, startup bio",
+    "notes": "Fonte ceresana.com",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-fob-invest-2027-02-10",
+    "name": "Future of BioInvestments 2027 (FoB:Invest) — pitch bioeconomia online",
+    "startISO": "2027-02-10T08:00:00+00:00",
+    "endISO": "2027-02-11T16:00:00+00:00",
+    "format": "online",
+    "venue": "Online (Microsoft Teams)",
+    "address": "Online",
+    "city": "Online",
+    "topic": "Due giorni di pitch online (5' ciascuno) di startup bioeconomia (materiali bio-based, fermentazione, enzimi, CO₂, circular) a VC, CVC e investitori industriali, con Dealflow Book, matchmaking 1:1 e Investor Choice Award. 09:00–17:00 CET (08:00–16:00 UK) il 10 e 11 feb",
+    "price": "Startup €280–350 · investitori vedi link",
+    "distKm": null,
+    "distNote": "Online — 08:00 UK",
+    "url": "https://ceresana.com/en/events/future-of-bioinvest-2027",
+    "types": [
+      "Pitch",
+      "VC/Angel networking"
+    ],
+    "zone": "online"
+  },
+  {
     "goodForCards": false,
     "priceNote": "vedi link",
     "audience": "Founder, angel, VC",
@@ -4529,6 +4701,31 @@
     ],
     "zone": "online",
     "source": "web"
+  },
+  {
+    "priceNote": "$95 per non membri (scalabile dalla quota associativa se ti iscrivi entro 3 mesi)",
+    "audience": "Angel investor (rete di donne investitrici), founder",
+    "notes": "Fonte Eventbrite",
+    "goodForCards": true,
+    "source": "web",
+    "id": "web-37-angels-pitch-forum-2027-02-12",
+    "name": "37 Angels — Pitch Forum (online, 12 Feb)",
+    "startISO": "2027-02-12T18:00:00+00:00",
+    "endISO": "2027-02-12T20:00:00+00:00",
+    "format": "online",
+    "venue": "Online",
+    "address": "Online",
+    "city": "Online",
+    "topic": "Circa 8 founder early-stage (selezionati su ~400) pitchano alla rete di investitrici 37 Angels: pitch 13:00–14:30 ET, poi networking e Q&A. 18:00–20:00 UK",
+    "price": "$95 (non membri)",
+    "distKm": null,
+    "distNote": "Online — 18:00 UK",
+    "url": "https://www.eventbrite.com/e/37-angels-pitch-forum-feb-12-tickets-2004876419340",
+    "types": [
+      "Pitch",
+      "VC/Angel networking"
+    ],
+    "zone": "online"
   },
   {
     "goodForCards": true,
